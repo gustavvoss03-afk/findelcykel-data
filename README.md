@@ -18,7 +18,7 @@ Udtræk: 1. december 2026. De nyeste tal ligger altid på [findelcykel.dk/prisin
 | `dato` | Dato for prisen (ÅÅÅÅ-MM-DD). Første række pr. model er første måling |
 | `model` | Modelnavn |
 | `maerke` | Mærke |
-| `type` | city, ladcykel, mtb, trekking, sport m.fl. |
+| `type` | city, ladcykel, mtb, sport eller trekking |
 | `butik` | Butikken, prisen er aflæst hos |
 | `pris_dkk` | Pris i danske kroner inkl. moms |
 
